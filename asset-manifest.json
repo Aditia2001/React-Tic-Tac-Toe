@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/ilyasa-tic-tac-toe/static/css/main.74008856.css",
-    "main.js": "/ilyasa-tic-tac-toe/static/js/main.f2080b8a.js",
-    "static/js/453.33d51414.chunk.js": "/ilyasa-tic-tac-toe/static/js/453.33d51414.chunk.js",
-    "index.html": "/ilyasa-tic-tac-toe/index.html",
-    "main.74008856.css.map": "/ilyasa-tic-tac-toe/static/css/main.74008856.css.map",
-    "main.f2080b8a.js.map": "/ilyasa-tic-tac-toe/static/js/main.f2080b8a.js.map",
-    "453.33d51414.chunk.js.map": "/ilyasa-tic-tac-toe/static/js/453.33d51414.chunk.js.map"
+    "main.css": "/Ilyasa-tic-tac-toe/static/css/main.74008856.css",
+    "main.js": "/Ilyasa-tic-tac-toe/static/js/main.066b80ad.js",
+    "static/js/453.33d51414.chunk.js": "/Ilyasa-tic-tac-toe/static/js/453.33d51414.chunk.js",
+    "index.html": "/Ilyasa-tic-tac-toe/index.html",
+    "main.74008856.css.map": "/Ilyasa-tic-tac-toe/static/css/main.74008856.css.map",
+    "main.066b80ad.js.map": "/Ilyasa-tic-tac-toe/static/js/main.066b80ad.js.map",
+    "453.33d51414.chunk.js.map": "/Ilyasa-tic-tac-toe/static/js/453.33d51414.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.74008856.css",
-    "static/js/main.f2080b8a.js"
+    "static/js/main.066b80ad.js"
   ]
 }
