@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/my-tic-tac-toe-app/static/css/main.74008856.css",
-    "main.js": "/my-tic-tac-toe-app/static/js/main.625160e1.js",
-    "static/js/453.33d51414.chunk.js": "/my-tic-tac-toe-app/static/js/453.33d51414.chunk.js",
-    "index.html": "/my-tic-tac-toe-app/index.html",
-    "main.74008856.css.map": "/my-tic-tac-toe-app/static/css/main.74008856.css.map",
-    "main.625160e1.js.map": "/my-tic-tac-toe-app/static/js/main.625160e1.js.map",
-    "453.33d51414.chunk.js.map": "/my-tic-tac-toe-app/static/js/453.33d51414.chunk.js.map"
+    "main.css": "/React-Tic-Tac-Toe/static/css/main.74008856.css",
+    "main.js": "/React-Tic-Tac-Toe/static/js/main.93a6be18.js",
+    "static/js/453.548a1fd4.chunk.js": "/React-Tic-Tac-Toe/static/js/453.548a1fd4.chunk.js",
+    "index.html": "/React-Tic-Tac-Toe/index.html",
+    "main.74008856.css.map": "/React-Tic-Tac-Toe/static/css/main.74008856.css.map",
+    "main.93a6be18.js.map": "/React-Tic-Tac-Toe/static/js/main.93a6be18.js.map",
+    "453.548a1fd4.chunk.js.map": "/React-Tic-Tac-Toe/static/js/453.548a1fd4.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.74008856.css",
-    "static/js/main.625160e1.js"
+    "static/js/main.93a6be18.js"
   ]
 }
